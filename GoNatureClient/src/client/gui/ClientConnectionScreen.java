@@ -14,7 +14,7 @@ import javafx.scene.text.FontWeight;
 import javafx.stage.Stage;
 import common.Message;
 import client.network.ClientSession;
-yazan
+
 import java.util.ArrayList;
 import java.util.Optional;
 /**
